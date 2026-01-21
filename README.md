@@ -1,16 +1,120 @@
-# React + Vite
+# React Routing (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project demonstrates **client-side routing in React** using **react-router-dom**, built on top of **Vite** for fast development and Hot Module Replacement (HMR).
 
-Currently, two official plugins are available:
+🔗 Repository: [https://github.com/devparamjeet/react-routing](https://github.com/devparamjeet/react-routing)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **React**
+* **Vite**
+* **react-router-dom**
+* **ESLint**
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📌 Project Purpose
+
+The main goal of this project is to:
+
+* Learn and implement **React Routing**
+* Understand **SPA (Single Page Application)** navigation
+* Use **react-router-dom** for page transitions without reload
+* Maintain a clean and minimal routing structure
+
+---
+
+## 🧭 Routing Features Implemented
+
+* Browser-based routing using `BrowserRouter`
+* Page navigation using `Routes` and `Route`
+* Multiple pages/components with different routes
+* Clean URL handling without page refresh
+* Centralized routing setup
+
+---
+
+## 🗂️ Example Routing Structure
+
+```jsx
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
+    </BrowserRouter>
+  );
+}
+
+export default App;
+```
+
+---
+
+## 📦 Getting Started
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/devparamjeet/react-routing.git
+```
+
+### 2️⃣ Install dependencies
+
+```bash
+npm install
+```
+
+### 3️⃣ Start development server
+
+```bash
+npm run dev
+```
+
+---
+
+## ⚡ Vite + React Setup
+
+This project uses **Vite** for a fast and optimized React development experience.
+
+Available official plugins:
+
+* **@vitejs/plugin-react** – Uses Babel for Fast Refresh
+* **@vitejs/plugin-react-swc** – Uses SWC for faster builds
+
+---
+
+## 🛠️ Future Improvements
+
+* Nested routes
+* Dynamic routes (`/user/:id`)
+* Protected routes (authentication based)
+* 404 Not Found page
+* Layout-based routing
+
+---
+
+## 👨‍💻 Author
+
+**Paramjeet Chaudhary**
+Full Stack Modern Web Developer
+
+---
+
+## ⭐ Support
+
+If this project helped you understand React Routing:
+
+* ⭐ Star the repository
+* 🍴 Fork it
+* 📢 Share it with others
